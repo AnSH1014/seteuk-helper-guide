@@ -68,6 +68,7 @@ footer{text-align:center;color:#7a8191;font-size:13px;padding:0 24px 48px}
 #lb{position:fixed;inset:0;background:rgba(10,14,25,.82);display:none;align-items:center;justify-content:center;z-index:20;padding:24px;cursor:zoom-out}
 #lb img{max-height:92vh;border-radius:12px}
 @media (max-width:900px){.flow{grid-template-columns:repeat(2,1fr)}.wrap{grid-template-columns:minmax(0,1fr)}table{display:block;overflow-x:auto}nav.toc{display:none}.two,.mock{grid-template-columns:1fr}section.step{padding:22px;border-radius:22px}.top .in{padding:0 16px}.hide-m{display:none}}
+.step h3{font-size:17px;margin:22px 0 8px}
 </style>
 </head>
 <body>
@@ -90,7 +91,7 @@ footer{text-align:center;color:#7a8191;font-size:13px;padding:0 24px 48px}
 <div class="flow">
   <a href="#s1"><b>1단계</b><span>사본 만들기</span></a>
   <a href="#s2"><b>2단계</b><span>권한 허용</span></a>
-  <a href="#s3"><b>3단계</b><span>설정·명단</span></a>
+  <a href="#s3"><b>3단계</b><span>설정·명단 올리기</span></a>
   <a href="#s4"><b>4단계</b><span>근거 모으기</span></a>
   <a href="#s6"><b>5단계</b><span>AI 초안</span></a>
   <a href="#s7"><b>6단계</b><span>검토·확정</span></a>
@@ -102,7 +103,7 @@ footer{text-align:center;color:#7a8191;font-size:13px;padding:0 24px 48px}
     <div class="h">시작하기</div>
     <a href="#s1">1. 사본 만들기</a>
     <a href="#s2">2. 처음 한 번, 권한 허용</a>
-    <a href="#s3">3. 설정과 명단</a>
+    <a href="#s3">3. 설정과 명단 올리기</a>
     <div class="h">근거 모으기</div>
     <a href="#s4">4. 채점표·설문 연결</a>
     <a href="#s5">5. 활동 기록과 통합 탭</a>
@@ -148,7 +149,7 @@ footer{text-align:center;color:#7a8191;font-size:13px;padding:0 24px 48px}
     </section>
 
     <section class="step" id="s3">
-      <h2><span class="no">3</span>설정과 명단</h2>
+      <h2><span class="no">3</span>설정과 명단 올리기</h2>
       <p class="lead"><span class="yellow">노란 칸</span>만 고치면 돼요. 흰 칸과 회색 칸은 자동으로 채워져요.</p>
       <img class="shot" src="img/04-settings.jpg" alt="설정 탭">
       <p class="cap">[설정] 탭: 교과명, 학기, 분량 한도(나이스 1500바이트), 작성 지침, 역량 표기 규칙을 내 교과에 맞게 고쳐요.</p>
@@ -157,8 +158,18 @@ footer{text-align:center;color:#7a8191;font-size:13px;padding:0 24px 48px}
         <li><b>예시 문장</b>: 잘 쓴 세특 1~2개를 넣으면 문체가 더 비슷해져요(학생 정보는 빼고).</li>
         <li><b>AI 제공자</b>: API 키가 없으면 '없음' 그대로 두세요. 복사·붙여넣기 방식으로 써요.</li>
       </ul>
+      <h3>명단은 파일로 올리면 가장 쉬워요</h3>
+      <img class="shot" src="img/05b-roster-upload.jpg" alt="홈 화면의 1단계 명단 올리기 카드">
+      <p class="cap">메뉴 <b>열기 (화면)</b> → 홈 맨 위 <b>1단계 · 명단 올리기</b>. 나이스에서 받은 반별 과목세특 엑셀(또는 학생 명단 엑셀)을 고르면 미리 보기가 나오고, <b>명단에 반영</b>을 누르면 [명단] 탭이 채워져요.</p>
+      <ul>
+        <li><b>여러 반 한꺼번에</b>: 반별 파일을 한 번에 여러 개 골라도 돼요.</li>
+        <li><b>학번 규칙</b>: 파일에 학번이 없으면 학년+반+번호로 만들어요. 1학년 6반 1번이 1601이면 기본값, 10601이면 두 번째 규칙을 고르세요.</li>
+        <li><b>자퇴·전출 학생</b>은 기본으로 빼요. 남기려면 체크를 끄세요.</li>
+        <li><b>올린 반만 바꾸기</b>를 고르면 다른 반 명단은 그대로 둬요. 예시 학생(가상)은 자동으로 지워져요.</li>
+        <li>나이스 양식을 올렸다면 8단계 나이스 내보내기에 같은 파일이 미리 들어가 있어요.</li>
+      </ul>
       <img class="shot" src="img/05-roster.jpg" alt="명단 탭">
-      <p class="cap">[명단] 탭: 반·번호·학번·이름을 붙여넣고 메뉴 <b>② 명단 반영·통합 새로 고침</b>을 눌러요.</p>
+      <p class="cap">직접 붙여넣어도 돼요. [명단] 탭에 반·번호·학번·이름을 붙여넣고 메뉴 <b>② 명단 반영·통합 새로 고침</b>을 눌러요.</p>
       <div class="tip warn">나이스 내보내기는 <b>반/번호와 이름이 모두 같아야</b> 채워져요. 나이스 명단과 같은 이름으로 적어 주세요.</div>
     </section>
 
