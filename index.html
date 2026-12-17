@@ -91,8 +91,8 @@ footer{text-align:center;color:#7a8191;font-size:13px;padding:0 24px 48px}
 <div class="flow">
   <a href="#s1"><b>1단계</b><span>사본 만들기</span></a>
   <a href="#s2"><b>2단계</b><span>권한 허용</span></a>
-  <a href="#s3"><b>3단계</b><span>설정·명단 올리기</span></a>
-  <a href="#s4"><b>4단계</b><span>근거 모으기</span></a>
+  <a href="#s3"><b>3단계</b><span>시작 설정</span></a>
+  <a href="#s4"><b>4단계</b><span>근거 연결</span></a>
   <a href="#s6"><b>5단계</b><span>AI 초안</span></a>
   <a href="#s7"><b>6단계</b><span>검토·확정</span></a>
   <a href="#s8"><b>7단계</b><span>나이스 내보내기</span></a>
@@ -103,7 +103,7 @@ footer{text-align:center;color:#7a8191;font-size:13px;padding:0 24px 48px}
     <div class="h">시작하기</div>
     <a href="#s1">1. 사본 만들기</a>
     <a href="#s2">2. 처음 한 번, 권한 허용</a>
-    <a href="#s3">3. 설정과 명단 올리기</a>
+    <a href="#s3">3. 시작 설정 (화면)</a>
     <div class="h">근거 모으기</div>
     <a href="#s4">4. 채점표·설문 연결</a>
     <a href="#s5">5. 활동 기록과 통합 탭</a>
@@ -125,7 +125,7 @@ footer{text-align:center;color:#7a8191;font-size:13px;padding:0 24px 48px}
       <p>사본이 열리고 몇 초 지나면 메뉴 줄 끝에 <span class="chip">세특 도우미</span> 메뉴가 생겨요.</p>
       <img class="shot" src="img/02-menu.jpg" alt="세특 도우미 메뉴가 펼쳐진 시트">
       <p class="cap">메뉴가 안 보이면 페이지를 새로 고침(<kbd>F5</kbd>)하고 10초쯤 기다려 주세요.</p>
-      <div class="tip blue">사본에는 <b>가상 학생 3명</b>의 예시 데이터가 들어 있어요. 먼저 화면을 둘러본 뒤, 실제로 쓸 때 메뉴 <b>예시 데이터 지우기</b>를 눌러 비우세요.</div>
+      <div class="tip blue">사본에는 <b>가상 학생 3명</b>의 예시 데이터가 들어 있어요. 예시 학생은 명단을 올리면 자동으로 지워져요.</div>
     </section>
 
     <section class="step" id="s2">
@@ -144,23 +144,23 @@ footer{text-align:center;color:#7a8191;font-size:13px;padding:0 24px 48px}
         <tr><td>외부 서비스 연결</td><td>API 키를 넣었을 때만 AI(Gemini·OpenAI·Claude)에 초안을 요청해요.</td></tr>
       </table>
       <div class="tip green">스크립트는 <b>선생님 계정 안에서만</b> 돌아가요. 다른 사람이나 개발자에게 데이터가 가지 않아요.</div>
-      <p>이미 설정된 시트에서 ① 처음 설정을 누르면 아래처럼 덮어쓸지 물어봐요. 예시를 다시 받고 싶을 때만 <b>예</b>를 누르세요.</p>
+      <p>메뉴 <b>고급 &gt; 예시로 되돌리기</b>를 누르면 아래처럼 물어봐요. 입력한 내용이 모두 지워지니 처음부터 다시 하고 싶을 때만 <b>예</b>를 누르세요.</p>
       <img class="shot" src="img/03-already.jpg" alt="이미 설정된 시트 확인 대화상자" style="max-width:min(100%,450px)">
     </section>
 
     <section class="step" id="s3">
-      <h2><span class="no">3</span>설정과 명단 올리기</h2>
-      <p class="lead"><span class="yellow">노란 칸</span>만 고치면 돼요. 흰 칸과 회색 칸은 자동으로 채워져요.</p>
-      <img class="shot" src="img/04-settings.jpg" alt="설정 탭">
-      <p class="cap">[설정] 탭: 교과명, 학기, 분량 한도(나이스 1500바이트), 작성 지침, 역량 표기 규칙을 내 교과에 맞게 고쳐요.</p>
-      <ul>
-        <li><b>작성 지침</b>: AI에게 주는 문체 규칙이에요. 학교 기재요령에 맞게 자유롭게 고치세요.</li>
-        <li><b>예시 문장</b>: 잘 쓴 세특 1~2개를 넣으면 문체가 더 비슷해져요(학생 정보는 빼고).</li>
-        <li><b>AI 제공자</b>: API 키가 없으면 '없음' 그대로 두세요. 복사·붙여넣기 방식으로 써요.</li>
-      </ul>
-      <h3>명단은 파일로 올리면 가장 쉬워요</h3>
-      <img class="shot" src="img/05b-roster-upload.jpg" alt="홈 화면의 1단계 명단 올리기 카드">
-      <p class="cap">메뉴 <b>열기 (화면)</b> → 홈 맨 위 <b>1단계 · 명단 올리기</b>. 나이스에서 받은 반별 과목세특 엑셀(또는 학생 명단 엑셀)을 고르면 미리 보기가 나오고, <b>명단에 반영</b>을 누르면 [명단] 탭이 채워져요.</p>
+      <h2><span class="no">3</span>시작 설정 (화면에서 한 번에)</h2>
+      <p class="lead">메뉴 <b>세특 도우미 &gt; 열기 (화면)</b>을 누르면 홈 맨 위에 <b>시작 설정</b> 5단계가 있어요. 위에서부터 차례로 하면 되고, 필수 두 단계가 끝나면 바로 초안을 만들 수 있어요.</p>
+      <img class="shot" src="img/05b-roster-upload.jpg" alt="홈 화면의 시작 설정 카드">
+      <table>
+        <tr><th style="width:26%">단계</th><th>하는 일</th><th style="width:14%">구분</th></tr>
+        <tr><td>1. 명단 올리기</td><td>나이스 반별 과목세특 엑셀(또는 명단 엑셀)을 올려요.</td><td>필수</td></tr>
+        <tr><td>2. 기본 정보 확인</td><td>교과명·학년도·학기·분량. 나이스 양식이면 미리 채워져 있어 확인만 하면 돼요.</td><td>필수</td></tr>
+        <tr><td>3. 근거 자료 연결</td><td>채점표·설문 시트 주소를 붙여넣고 가져올 열을 골라요.</td><td>권장</td></tr>
+        <tr><td>4. 작성 지침</td><td>문체 규칙·역량 표기·금지 표현. 기본값을 그대로 써도 돼요.</td><td>선택</td></tr>
+        <tr><td>5. 초안 방식</td><td>프롬프트 복사 또는 API 키로 자동 생성.</td><td>선택</td></tr>
+      </table>
+      <h3>1단계 · 명단 올리기</h3>
       <ul>
         <li><b>여러 반 한꺼번에</b>: 반별 파일을 한 번에 여러 개 골라도 돼요.</li>
         <li><b>학번 규칙</b>: 파일에 학번이 없으면 학년+반+번호로 만들어요. 1학년 6반 1번이 1601이면 기본값, 10601이면 두 번째 규칙을 고르세요.</li>
@@ -168,26 +168,25 @@ footer{text-align:center;color:#7a8191;font-size:13px;padding:0 24px 48px}
         <li><b>올린 반만 바꾸기</b>를 고르면 다른 반 명단은 그대로 둬요. 예시 학생(가상)은 자동으로 지워져요.</li>
         <li>나이스 양식을 올렸다면 8단계 나이스 내보내기에 같은 파일이 미리 들어가 있어요.</li>
       </ul>
-      <img class="shot" src="img/05-roster.jpg" alt="명단 탭">
-      <p class="cap">직접 붙여넣어도 돼요. [명단] 탭에 반·번호·학번·이름을 붙여넣고 메뉴 <b>② 명단 반영·통합 새로 고침</b>을 눌러요.</p>
-      <div class="tip warn">나이스 내보내기는 <b>반/번호와 이름이 모두 같아야</b> 채워져요. 나이스 명단과 같은 이름으로 적어 주세요.</div>
+      <div class="tip warn">나이스 내보내기는 <b>반/번호와 이름이 모두 같아야</b> 채워져요. 명단은 나이스 양식으로 올리는 게 가장 안전해요.</div>
+      <h3>2·4·5단계는 시트에도 그대로 남아요</h3>
+      <img class="shot" src="img/04-settings.jpg" alt="설정 탭">
+      <p class="cap">화면에서 저장한 값은 [설정] 탭에 구역별(기본 정보 / 작성 지침 / 초안 방식)로 들어가요. 시트에서 노란 칸을 직접 고쳐도 돼요. API 키는 시트가 아니라 내 계정에만 저장돼요.</p>
     </section>
 
     <section class="step" id="s4">
-      <h2><span class="no">4</span>채점표·설문 연결하기</h2>
-      <p class="lead">선생님마다 채점표 모양이 달라도 괜찮아요. <b>어느 열에 학번이 있고, 어느 열을 가져올지</b>만 알려 주면 돼요.</p>
+      <h2><span class="no">4</span>채점표·설문 연결하기 (시작 설정 3단계)</h2>
+      <p class="lead">선생님마다 채점표 모양이 달라도 괜찮아요. 시트 주소만 붙여넣으면 <b>학번·이름 열을 자동으로 찾고</b>, 가져올 열은 체크로 골라요.</p>
+      <img class="shot" src="img/06b-sources-screen.jpg" alt="근거 자료 연결 화면">
+      <ol>
+        <li>채점 시트·설문 응답 시트 주소를 붙여넣고 <b>불러오기</b>를 눌러요.</li>
+        <li>탭을 고르고, 학번 열·이름 열이 맞는지 확인해요. 머리글 줄도 자동으로 찾아요.</li>
+        <li>세특 근거가 될 열(관심 직업, 점수, 채점 근거 등)을 체크하고 <b>추가하고 가져오기</b>를 눌러요.</li>
+      </ol>
+      <p>원본은 건드리지 않고 숨긴 '원본_자료이름' 탭에 복사본을 만들어 [통합] 탭에 모아요. 연결한 자료는 목록에서 끄고 켤 수 있어요. 원본이 바뀌면 메뉴 <b>고급 &gt; 자료 다시 가져오기</b>를 누르세요.</p>
+      <details><summary class="small">시트에서 직접 적고 싶다면: [자료 목록] 탭</summary>
       <img class="shot" src="img/06-sources.jpg" alt="자료 목록 탭">
-      <table>
-        <tr><th style="width:22%">칸</th><th>적는 것</th><th style="width:28%">예</th></tr>
-        <tr><td>자료 이름</td><td>통합 탭에 보일 이름</td><td>1차 수행평가</td></tr>
-        <tr><td>원본 시트 URL</td><td>채점 시트·설문 응답 시트 주소. 비우면 이 시트의 '원본_자료이름' 탭을 써요.</td><td>https://docs.google.com/…</td></tr>
-        <tr><td>원본 탭</td><td>탭 이름. 여러 개면 쉼표, 모든 탭은 *</td><td>6반, 7반 또는 *</td></tr>
-        <tr><td>머리글 행</td><td>열 제목이 있는 줄 번호</td><td>1</td></tr>
-        <tr><td>학번 열 · 이름 열</td><td>열 글자</td><td>A · B</td></tr>
-        <tr><td>가져올 열</td><td>세특 근거가 될 열 글자</td><td>C, D, E</td></tr>
-        <tr><td>여러 번 제출 시</td><td>한 학생이 두 번 이상 낸 경우</td><td>마지막 / 처음 / 모두 합치기</td></tr>
-      </table>
-      <p>다 적었으면 메뉴 <b>③ 자료 가져오기</b>를 눌러요. 원본은 건드리지 않고 '원본_자료이름' 탭에 복사본을 만들어요. 학번이 안 맞는 행은 [연결 확인] 탭에 모여요.</p>
+      <p class="cap">자료 이름, 원본 시트 URL, 원본 탭(여러 개면 쉼표, 모든 탭은 *), 머리글 행, 학번 열·이름 열(열 글자), 가져올 열, 여러 번 제출 시 처리를 적고 메뉴 고급 &gt; 자료 다시 가져오기를 눌러요.</p></details>
     </section>
 
     <section class="step" id="s5">
@@ -257,16 +256,15 @@ footer{text-align:center;color:#7a8191;font-size:13px;padding:0 24px 48px}
       <h2>탭 한눈에 보기</h2>
       <table>
         <tr><th style="width:22%">탭</th><th>하는 일</th><th style="width:20%">손대는 곳</th></tr>
-        <tr><td>사용 안내</td><td>간단한 순서 안내</td><td>-</td></tr>
-        <tr><td>설정</td><td>교과명, 분량, 작성 지침, AI 제공자</td><td>노란 칸</td></tr>
-        <tr><td>자료 목록</td><td>채점·설문 시트 연결 정보</td><td>노란 칸</td></tr>
-        <tr><td>활동 기록</td><td>게시판·학습지·관찰 한 줄 기록</td><td>노란 칸</td></tr>
-        <tr><td>금지어</td><td>금지 표현과 대체어</td><td>필요하면 추가</td></tr>
-        <tr><td>명단</td><td>반·번호·학번·이름</td><td>붙여넣기</td></tr>
+        <tr><td>사용 안내</td><td>시작 방법, 지금 상태, 이 안내 사이트 링크</td><td>-</td></tr>
+        <tr><td>명단</td><td>반·번호·학번·이름·학적·올린 파일(화면 1단계)</td><td>보통은 화면에서</td></tr>
+        <tr><td>설정</td><td>기본 정보 / 작성 지침 / 초안 방식 (화면 2·4·5단계)</td><td>보통은 화면에서</td></tr>
+        <tr><td>자료 목록</td><td>연결한 채점·설문 시트 (화면 3단계)</td><td>보통은 화면에서</td></tr>
+        <tr><td>금지어</td><td>금지 표현과 대체어 (화면 4단계)</td><td>필요하면 추가</td></tr>
         <tr><td>통합</td><td>학생별 근거 모음(자동)</td><td>노란 열만</td></tr>
         <tr><td>세특 초안</td><td>AI 초안, 교사 수정본, 확정</td><td>수정본·확정</td></tr>
-        <tr><td>연결 확인</td><td>학번이 안 맞는 행 목록(자동)</td><td>확인만</td></tr>
-        <tr><td>원본_…</td><td>가져온 자료 복사본(자동)</td><td>-</td></tr>
+        <tr><td>활동 기록</td><td>게시판·학습지·관찰 한 줄 기록</td><td>노란 칸</td></tr>
+        <tr><td>숨긴 탭</td><td>연결 확인(학번이 안 맞는 행), 원본_…(가져온 자료 복사본)</td><td>필요할 때 숨기기 해제</td></tr>
       </table>
     </section>
 
@@ -276,7 +274,7 @@ footer{text-align:center;color:#7a8191;font-size:13px;padding:0 24px 48px}
       <details><summary>"Google에서 확인하지 않은 앱"이라고 나와서 불안해요.</summary><p>구글 심사를 받지 않은 개인 스크립트에 항상 뜨는 안내예요. 사본은 선생님 드라이브에 있고, 선생님 계정 권한으로만 돌아가요.</p></details>
       <details><summary>휴대폰에서도 쓸 수 있나요?</summary><p>모바일 시트 앱은 맞춤 메뉴를 지원하지 않아요. 메뉴 <b>웹 앱 주소 보기 (모바일용)</b> 안내에 따라 웹 앱으로 배포하면 휴대폰 브라우저에서 같은 화면을 쓸 수 있어요.</p></details>
       <details><summary>학생 이름이 AI에 전달되나요?</summary><p>프롬프트에는 학번과 근거 자료만 들어가요. 근거 내용에 이름을 직접 적지 않도록 주의해 주세요. 검사에서 초안에 이름이 들어가면 '이름 포함'으로 알려 줘요.</p></details>
-      <details><summary>예시 데이터를 지웠다가 다시 보고 싶어요.</summary><p>메뉴 ① 처음 설정을 누르고 '예'를 고르면 예시가 다시 만들어져요. 설정·자료 목록·명단이 예시로 바뀌니 주의하세요.</p></details>
+      <details><summary>예시 데이터를 지웠다가 다시 보고 싶어요.</summary><p>메뉴 고급 &gt; 예시로 되돌리기를 누르고 '예'를 고르면 예시가 다시 만들어져요. 입력한 설정·자료·명단·활동 기록이 모두 지워지니 주의하세요.</p></details>
     </section>
   </main>
 </div>
